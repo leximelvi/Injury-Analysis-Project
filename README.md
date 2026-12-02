@@ -14,7 +14,7 @@ I looked at every injury across seven Premier League clubs in the 2023-24 season
 
 - **118 injuries** to **73 players** at Arsenal, Aston Villa, Brentford, Burnley, Everton, Newcastle, and Tottenham
 - For each injury: player age, position, injury type, dates out, and match ratings for the **3 games before** and **3 games after** the injury
-- Source: <!-- add the dataset link (e.g. Kaggle) here -->
+- Source: https://www.kaggle.com/datasets/amritbiswas007/player-injuries-and-team-performance-dataset/data
 
 ## Approach
 
