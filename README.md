@@ -63,5 +63,5 @@ Then open the notebooks in this order:
 Python (pandas, NumPy, SciPy, Matplotlib, Plotly) · Tableau · Jupyter
 
 ---
-**Alexandra Melville** · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
+**Alexandra Melville** · [LinkedIn](https://www.linkedin.com/in/alexandra-melville)
 
