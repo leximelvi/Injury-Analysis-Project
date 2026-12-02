@@ -2,6 +2,8 @@
 
 **[Interactive Tableau dashboard](https://public.tableau.com/app/profile/lexi.melville/viz/InjuryAnalysis_17926827762260/PremierLeagueInjuryAnalysis23-34)** · **[Tableau workbook (.twbx)](Injury%20Analysis.twbx)** · **[Presentation slides](https://www.icloud.com/keynote/01d5z7PxoA26aF1oeDmWj_9Kg#Injury_Analysis_Python_Project)**
 
+> **Follow-up project:** I extended this analysis to five seasons in an interactive app with a SQL database. **[Open the Soccer Injury Tracker](https://soccer-injury-tracker.streamlit.app/)** · [Code](https://github.com/leximelvi/Soccer-Injury-Tracker-App)
+
 <img width="989" height="786" alt="Screenshot 2026-12-02 at 9 42 29 AM" src="https://github.com/user-attachments/assets/311b6d22-b7da-4818-8eee-3c14b7f35555" />
 
 ## The problem
@@ -37,15 +39,22 @@ I looked at every injury across seven Premier League clubs in the 2023-24 season
 
 *Limits:* one season, seven teams, and three matches on either side of each injury, so these are patterns worth testing on more data rather than firm rules.
 
+*Tested on more data:* in my [follow-up app](https://soccer-injury-tracker.streamlit.app/), I reran this analysis on five seasons (644 absences). The knee finding held: ratings still dropped after knee injuries. The 0.63 correlation for young players with one injury didn't: across all seasons it fell to 0.26, so it was most likely due to the small 2023-24 sample.
+
 ## What's next
 
-I'm turning this analysis into an ongoing project: a Python app with a SQL database that will cover more seasons and leagues and let coaches explore injury recovery themselves.
+I turned this analysis into an ongoing project: **[Soccer Injury Tracker](https://soccer-injury-tracker.streamlit.app/)** ([code](https://github.com/leximelvi/Soccer-Injury-Tracker-App)), a Python app with a SQL database that covers five seasons and adds:
+
+- Days out and return to form for every injury type, with filters for season, team, position, age, and injury history
+- How much each team misses an injured player, by position (losing the goalkeeper hurts most)
+- Sourced corrections to the raw data and an adjustment for the 2020 COVID shutdown
+- A check of every finding in this project against the larger dataset
 
 ## How to run it
 
 ```bash
-git clone https://github.com/leximelvi/Injury-Analysis-Python-Project.git
-cd Injury-Analysis-Python-Project
+git clone https://github.com/leximelvi/Injury-Analysis-Project.git
+cd Injury-Analysis-Project
 pip install pandas numpy matplotlib scipy plotly highlight-text jupyter
 jupyter notebook
 ```
