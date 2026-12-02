@@ -39,7 +39,7 @@ I looked at every injury across seven Premier League clubs in the 2023-24 season
 
 ## What's next
 
-I'm turning this analysis into an ongoing project: an R Shiny app with a SQL database that will cover more seasons and leagues and let coaches explore injury recovery themselves.
+I'm turning this analysis into an ongoing project: a Python app with a SQL database that will cover more seasons and leagues and let coaches explore injury recovery themselves.
 
 ## How to run it
 
