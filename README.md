@@ -2,7 +2,7 @@
 
 **[Interactive Tableau dashboard](https://public.tableau.com/app/profile/lexi.melville/viz/InjuryAnalysis_17926827762260/PremierLeagueInjuryAnalysis23-34)** · **[Presentation slides](https://www.icloud.com/keynote/01d5z7PxoA26aF1oeDmWj_9Kg#Injury_Analysis_Python_Project)**
 
-<img width="993" height="780" alt="Screenshot 2026-12-02 at 9 23 35 AM" src="https://github.com/user-attachments/assets/eb2867ef-d085-44c8-aae4-55c392b7f015" />
+<img width="989" height="786" alt="Screenshot 2026-12-02 at 9 42 29 AM" src="https://github.com/user-attachments/assets/311b6d22-b7da-4818-8eee-3c14b7f35555" />
 
 ## The problem
 
