@@ -1,6 +1,6 @@
 # Premier League Injuries: Do Players Return to Form?
 
-**[Interactive Tableau dashboard](https://public.tableau.com/app/profile/lexi.melville/viz/InjuryAnalysis_17926827762260/PremierLeagueInjuryAnalysis23-34)** · **[Presentation slides](https://www.icloud.com/keynote/01d5z7PxoA26aF1oeDmWj_9Kg#Injury_Analysis_Python_Project)**
+**[Interactive Tableau dashboard](https://public.tableau.com/app/profile/lexi.melville/viz/InjuryAnalysis_17926827762260/PremierLeagueInjuryAnalysis23-34)** · **[Tableau workbook (.twbx)](Injury%20Analysis.twbx)** · **[Presentation slides](https://www.icloud.com/keynote/01d5z7PxoA26aF1oeDmWj_9Kg#Injury_Analysis_Python_Project)**
 
 <img width="989" height="786" alt="Screenshot 2026-12-02 at 9 42 29 AM" src="https://github.com/user-attachments/assets/311b6d22-b7da-4818-8eee-3c14b7f35555" />
 
@@ -54,14 +54,33 @@ Then open the notebooks in this order:
 
 | Notebook | What it does |
 |---|---|
-| `Injury Data Clean Up.ipynb` | Cleans `player_injuries_impact.csv` into `latest_season.csv` |
+| `Injury Data Clean Up.ipynb` | Cleans `player_injuries_impact.csv` and saves the result as `latest_season.csv` |
 | `Preliminary Visuals.ipynb` | Early exploratory charts |
 | `Final Visuals.ipynb` | Final charts used in the presentation |
 
+### Open the Tableau workbook
+
+`Injury Analysis.twbx` is a packaged workbook, so the data is built in and nothing needs to be connected. To open it:
+
+1. Click [`Injury Analysis.twbx`](Injury%20Analysis.twbx) above, then click **Download raw file**.
+2. Open it in [Tableau Public](https://www.tableau.com/products/public/download) (free) or Tableau Desktop.
+
+Prefer not to download anything? The [online dashboard](https://public.tableau.com/app/profile/lexi.melville/viz/InjuryAnalysis_17926827762260/PremierLeagueInjuryAnalysis23-34) shows the same views.
+
+## Files
+
+| File | Description |
+|---|---|
+| `player_injuries_impact.csv` | Raw data from Kaggle |
+| `latest_season.csv` | Cleaned 2023-24 data used for analysis and the dashboard |
+| `Injury Data Clean Up.ipynb` | Data cleaning |
+| `Preliminary Visuals.ipynb` | Exploratory charts |
+| `Final Visuals.ipynb` | Final charts |
+| `Injury Analysis.twbx` | Tableau workbook with data included |
+
 ## Tools
 
-Python (pandas, NumPy, SciPy, Matplotlib, Plotly) · Tableau · Jupyter
+Python (pandas, NumPy, SciPy, Matplotlib, Plotly) · Tableau Desktop / Tableau Public · Jupyter
 
 ---
 **Alexandra Melville** · [LinkedIn](https://www.linkedin.com/in/alexandra-melville)
-
