@@ -1,15 +1,67 @@
-# Injury-Analysis-Python-Project
+# Premier League Injuries: Do Players Return to Form?
 
-I am currently a data science fellow at the New York City Data Science Academy.
+**[Interactive Tableau dashboard](https://public.tableau.com/app/profile/lexi.melville/viz/InjuryAnalysis_17926827762260/PremierLeagueInjuryAnalysis23-34)** · **[Presentation slides](https://www.icloud.com/keynote/01d5z7PxoA26aF1oeDmWj_9Kg#Injury_Analysis_Python_Project)**
 
-Soccer is a growing sport in the US and with the World Cup being hosted here next summer, I thought it would be interesting to do an injury analysis on players.
+<img width="993" height="780" alt="Screenshot 2026-12-02 at 9 23 35 AM" src="https://github.com/user-attachments/assets/eb2867ef-d085-44c8-aae4-55c392b7f015" />
 
-Sports are an integral part of many people's lives. Whether it's sports betting, a fantasy league, or a team you are a die hard fan of. I fall in the category of a die hard fan and thought it would be fun to explore data from the English Premier League. Managers and Team owners have to make decisions about the players on their team regarding whether to sell, keep, let go, start, or use as a substitute.
+## The problem
 
-I approached this overarching question by looking at data of injured players based on age group (Under 27, 27 and Older), the type of injury, and whether they had one injury or multiple injuries. I took a look at whether age had an effect on a player's ability to return to form. I then looked at the types of injuries players had and what effect they had on the player. Lastly, I looked at how many injuries the players had. I compared the different pieces of data I analyzed with the player ratings to determine how well a player returned to form.
+When a key player gets hurt, managers have to decide whether to keep starting them, move them to the bench, or let them go. Fans, fantasy players, and bettors face the same question: **once a player comes back, are they still the same player?**
 
-For this project, I primarily focused on 7 Premier League teams: Arsenal, Tottenham, Newcastle, Aston Villa, Everton, Burnley, and Brentford. I was interested in seeing if there was a way to help managers and team owners to determine when it was time to turn a starting player into a substitue, or to even let the player go.
+I looked at every injury across seven Premier League clubs in the 2023-24 season to find out which factors best predict whether a player returns to form.
 
-Please find a link to my Keynote Presentation and Tableau Dashboard below.
-https://www.icloud.com/keynote/01d5z7PxoA26aF1oeDmWj_9Kg#Injury_Analysis_Python_Project
-https://public.tableau.com/app/profile/lexi.melville/viz/InjuryAnalysis_17926827762260/PremierLeagueInjuryAnalysis23-34
+## The data
+
+- **118 injuries** to **73 players** at Arsenal, Aston Villa, Brentford, Burnley, Everton, Newcastle, and Tottenham
+- For each injury: player age, position, injury type, dates out, and match ratings for the **3 games before** and **3 games after** the injury
+- Source: <!-- add the dataset link (e.g. Kaggle) here -->
+
+## Approach
+
+1. **Cleaning** (`Injury Data Clean Up.ipynb`)
+   - Standardized more than 30 inconsistent injury labels (for example, "Knee surgery," "meniscus injury," and "Cruciate ligament surgery" all became *Knee Injury*)
+   - Parsed the date text, filled players still out at season's end with the last day of the season, and calculated days missed
+   - Converted ratings to numbers, treated "N.A." as missing, and averaged each player's 3 games before and after injury
+2. **Grouping:** split players by age (under 27, 27 and older) and by injury history (one injury vs. multiple injuries)
+3. **Analysis:** compared ratings before and after injury by injury type, age group, injury history, and team
+4. **Visualization:** built the charts in Python (`Final Visuals.ipynb`) and an interactive Tableau dashboard
+
+## Key findings
+
+- **Knee injuries were the only common injury that made players worse.** Average rating fell from **6.38 to 6.11** after a knee injury. Hamstring (6.23 → 6.47) and ankle (6.39 → 6.44) ratings actually rose slightly.
+- **Injury type mattered more than age.** I expected older players to struggle most. Instead, injury type was the clearest signal.
+- **Young players with a single injury were the most predictable.** For players under 27 with one injury, their rating before the injury lined up closely with their rating after (correlation 0.63). For every other group it was much weaker (0.13 to 0.27).
+- **Injuries weren't spread evenly.** Newcastle had the most injuries (34), and knee injuries made up more than half of Burnley's.
+
+**Takeaway for clubs:** a knee injury deserves extra caution when deciding whether a returning player goes straight back into the starting lineup.
+
+*Limits:* one season, seven teams, and three matches on either side of each injury, so these are patterns worth testing on more data rather than firm rules.
+
+## What's next
+
+I'm turning this analysis into an ongoing project: an R Shiny app with a SQL database that will cover more seasons and leagues and let coaches explore injury recovery themselves.
+
+## How to run it
+
+```bash
+git clone https://github.com/leximelvi/Injury-Analysis-Python-Project.git
+cd Injury-Analysis-Python-Project
+pip install pandas numpy matplotlib scipy plotly highlight-text jupyter
+jupyter notebook
+```
+
+Then open the notebooks in this order:
+
+| Notebook | What it does |
+|---|---|
+| `Injury Data Clean Up.ipynb` | Cleans `player_injuries_impact.csv` into `latest_season.csv` |
+| `Preliminary Visuals.ipynb` | Early exploratory charts |
+| `Final Visuals.ipynb` | Final charts used in the presentation |
+
+## Tools
+
+Python (pandas, NumPy, SciPy, Matplotlib, Plotly) · Tableau · Jupyter
+
+---
+**Alexandra Melville** · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)<img width="993" height="780" alt="Screenshot 2026-12-02 at 9 23 35 AM" src="https://github.com/user-attachments/assets/c9a3f768-acc8-4c04-962d-bfb99c70ebee" />
+
